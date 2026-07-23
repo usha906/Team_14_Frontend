@@ -1,0 +1,29 @@
+.qc-profile-tabs {
+  display: flex;
+  gap: 8px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 24px;
+}
+
+.qc-profile-tabs button {
+  border: none;
+  background: transparent;
+  padding: 10px 4px;
+  margin-right: 20px;
+  font-weight: 700;
+  font-size: 14.5px;
+  color: var(--ink-400);
+  border-bottom: 2px solid transparent;
+}
+
+.qc-profile-tabs button.active {
+  color: var(--forest-900);
+  border-bottom-color: var(--forest-700);
+}
+
+.qc-address-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 560px;
+}

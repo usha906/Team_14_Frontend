@@ -1,0 +1,170 @@
+.qc-auth {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+}
+
+.qc-auth-art {
+  position: relative;
+  background: linear-gradient(160deg, var(--forest-900) 0%, var(--forest-700) 55%, var(--forest-500) 100%);
+  color: #fff;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.qc-auth-art-top a {
+  display: inline-flex;
+}
+
+.qc-auth-art-top svg rect {
+  fill: #fff;
+}
+
+.qc-auth-art-top svg path {
+  stroke: var(--forest-700);
+}
+
+.qc-auth-art-top span {
+  color: #fff !important;
+}
+
+.qc-auth-quote h2 {
+  color: #fff;
+  font-size: 34px;
+  line-height: 1.15;
+  max-width: 420px;
+}
+
+.qc-auth-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 18px;
+  width: fit-content;
+}
+
+.qc-auth-side {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 32px;
+}
+
+.qc-auth-form-wrap {
+  width: 100%;
+  max-width: 400px;
+}
+
+.qc-auth-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: var(--forest-100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.qc-auth-form-wrap h1 {
+  font-size: 26px;
+}
+
+.qc-auth-form-wrap > p {
+  margin-top: 6px;
+  margin-bottom: 26px;
+}
+
+.qc-role-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--cream-100);
+  border-radius: var(--radius-sm);
+  padding: 4px;
+  margin-bottom: 22px;
+}
+
+.qc-role-toggle button {
+  border: none;
+  background: transparent;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 13.5px;
+  color: var(--ink-600);
+}
+
+.qc-role-toggle button.active {
+  background: var(--forest-700);
+  color: #fff;
+}
+
+.qc-row-fields {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13.5px;
+  margin: -6px 0 18px;
+}
+
+.qc-row-fields label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--ink-600);
+}
+
+.qc-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink-400);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin: 20px 0;
+}
+
+.qc-divider::before,
+.qc-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.qc-auth-switch {
+  text-align: center;
+  margin-top: 22px;
+  font-size: 14.5px;
+}
+
+.qc-auth-switch a {
+  color: var(--forest-700);
+  font-weight: 700;
+}
+
+.qc-vendor-fields {
+  border-top: 1px dashed var(--line);
+  margin-top: 4px;
+  padding-top: 16px;
+}
+
+@media (max-width: 880px) {
+  .qc-auth {
+    grid-template-columns: 1fr;
+  }
+  .qc-auth-art {
+    display: none;
+  }
+}
